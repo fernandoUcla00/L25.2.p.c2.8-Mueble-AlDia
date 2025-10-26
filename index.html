@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mueble-AlDia</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <h2>Mueble-AlDia</h2>
+    
+    <section id="moviliariaForm" hidden>
+        <h3 style="width: 250px;">moviliaria: <span id="moviliariaForm_lblTipo"></span></h3>
+        <label>factura:
+            <input type="text" id="moviliariaForm_inFactura"></input>
+        </label>
+        <label>Coordenada X:
+            <input type="number" id="moviliariaForm_inTipoMadera"></input>
+        </label>
+        <label hidden id="moviliariaForm_divInTipoTela">Tipo de Tela:
+            <input type="number" id="moviliariaForm_inTipoTela"></input>
+        </label>
+        <label hidden id="moviliariaForm_divInCantidadSillas">Cantidad de Sillas:
+            <input type="number" id="moviliariaForm_inCantidadSillas"></input>
+        </label>
+        <div>
+            <button id="moviliariaForm_btAceptarMueble" hidden>Aceptar</button>
+            <button id="moviliariaForm_btAceptarComedor" hidden>Aceptar</button>
+            <button id="moviliariaForm_btCancelar">Cancelar</button>
+        </div>
+    </section>
+
+    <section id="mainForm">
+        <h3>moviliarias Procesadas</h3>
+        <table>
+            <thead>
+                <th>Factura</th>
+                <th>Madera</th>
+                <th>Silla</th>
+                <th>Tela</th>
+                <th>PrecioM3</th>
+                <th>M3</th>
+                <th>Incremento</th>
+                <th>Precio</th>
+            </thead>
+            <tbody id="mainForm_datamoviliaria"></tbody>
+        </table>
+        <div class="divBotones">
+            <button id="mainForm_btAgregarMurble">+ Mueble</button>
+            <button id="mainForm_btAgregarComedor">+ Comedor</button>
+        </div>
+        <h3>Resultados del Procesador</h3>
+        <div class="divSalida">
+            <label>Monto total vendido:
+                <span id="mainForm_lblMontoTotalVendido"></span>
+            </label>
+            <label>Mayor producto vendido:
+                <span id="mainForm_lblMayorProductoVendido"></span>
+            </label>
+        </div>
+    </section>
+
+    <script type="module">
+        import Cl_index from "./dist/CL_index.js";
+        new CL_index();
+    </script>
+</body>
+
+</html>
